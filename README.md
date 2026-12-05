@@ -4,7 +4,7 @@
 
 DispatchMesh сверяет статусы склада, CRM и перевозчика и показывает, какие отправления просрочены, где источники спорят и какие события нельзя безопасно принять. Это локальная инженерная демонстрация на Python и SQLite с синтетическими данными, не внедрение у клиента.
 
-[English overview](docs/README.en.md) · [Архитектура и масштабирование](docs/architecture.md) · [Передача на GitHub](docs/github-handoff.md)
+[English overview](docs/README.en.md) · [Архитектура и масштабирование](docs/architecture.md)
 
 ![Фактические результаты синтетического прогона](docs/benchmark.svg)
 
