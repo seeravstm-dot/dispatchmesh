@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1176 403" role="img" aria-labelledby="title desc">
+<title id="title">DispatchMesh benchmark</title>
+<desc id="desc">Single-machine benchmark on synthetic logistics data.</desc>
+<defs><linearGradient id="base"><stop stop-color="#081923"/><stop offset="1" stop-color="#17443e"/></linearGradient></defs>
+<rect width="1176" height="403" rx="24" fill="url(#base)"/>
+<g font-family="system-ui, sans-serif">
+<text x="44" y="57" fill="#7ce5cd" font-weight="700" font-size="16" letter-spacing="2.4">DISPATCHMESH · LOCAL BENCHMARK</text>
+<text x="44" y="120" fill="#f1f9fb" font-size="52" font-weight="700">The same event is not a new shipment.</text>
+<text x="44" y="162" fill="#bed6d8" font-size="21">Reopened the store after the first million events; replayed the stream from the beginning.</text>
+
+<g transform="translate(44 204)">
+<rect width="260" height="124" rx="14" fill="#112a36" stroke="#234654"/>
+<text x="18" y="56" fill="#f1f9fb" font-size="36" font-weight="700">500 000</text>
+<text x="18" y="91" fill="#a5c4c7" font-size="15" letter-spacing="1.7">SHIPMENTS</text>
+</g>
+<g transform="translate(320 204)">
+<rect width="260" height="124" rx="14" fill="#112a36" stroke="#234654"/>
+<text x="18" y="56" fill="#f1f9fb" font-size="36" font-weight="700">2 000 000</text>
+<text x="18" y="91" fill="#a5c4c7" font-size="15" letter-spacing="1.7">UNIQUE EVENTS</text>
+</g>
+<g transform="translate(596 204)">
+<rect width="260" height="124" rx="14" fill="#112a36" stroke="#234654"/>
+<text x="18" y="56" fill="#f1f9fb" font-size="36" font-weight="700">1 025 000</text>
+<text x="18" y="91" fill="#a5c4c7" font-size="15" letter-spacing="1.7">REPLAYS DEDUPED</text>
+</g>
+<g transform="translate(872 204)">
+<rect width="260" height="124" rx="14" fill="#112a36" stroke="#234654"/>
+<text x="18" y="56" fill="#f1f9fb" font-size="36" font-weight="700">500</text>
+<text x="18" y="91" fill="#a5c4c7" font-size="15" letter-spacing="1.7">CONFLICTS ISOLATED</text>
+</g>
+<text x="44" y="371" fill="#bed6d8" font-size="17">Synthetic fixture · 8 SQLite partitions · 46.102 s end-to-end · 0 projection mismatches</text>
+</g></svg>

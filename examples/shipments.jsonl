@@ -1,0 +1,6 @@
+{"shipment":"EXAMPLE-01","source":"carrier","seq":2,"event_id":"C2","status":"delivered","happened":1800000100,"due":1800000000}
+{"shipment":"EXAMPLE-01","source":"crm","seq":1,"event_id":"A1","status":"cancelled","happened":1799999400,"due":1800000000}
+{"shipment":"EXAMPLE-01","source":"warehouse","seq":1,"event_id":"W1","status":"packed","happened":1799999200,"due":1800000000}
+{"shipment":"EXAMPLE-01","source":"carrier","seq":1,"event_id":"C1","status":"in_transit","happened":1799999500,"due":1800000000}
+{"shipment":"EXAMPLE-01","source":"carrier","seq":2,"event_id":"C2","status":"delivered","happened":1800000100,"due":1800000000}
+{"shipment":"EXAMPLE-01","source":"carrier","seq":2,"event_id":"C2","status":"created","happened":1800000100,"due":1800000000}
