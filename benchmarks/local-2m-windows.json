@@ -1,0 +1,299 @@
+{
+  "dataset": "synthetic, deterministic",
+  "python": "3.12.10",
+  "sqlite": "3.49.1",
+  "shards": 8,
+  "batch": 8000,
+  "partial": {
+    "inserted": 1000000,
+    "duplicates": 0,
+    "conflicts": 0
+  },
+  "resume": {
+    "inserted": 1000000,
+    "duplicates": 1025000,
+    "conflicts": 500
+  },
+  "summary": {
+    "as_of": 1800000000,
+    "counts": {
+      "delivered": 461538,
+      "in_transit": 38462,
+      "journal_events": 2000000,
+      "late_delivery": 65934,
+      "overdue_open": 19230,
+      "quarantined": 500,
+      "shipments": 500000,
+      "status_divergence": 94709,
+      "terminal_conflict": 27149
+    },
+    "examples": [
+      {
+        "shipment": "S000000011",
+        "state": "delivered",
+        "authority": "carrier",
+        "due": 1799995011,
+        "flags": [
+          "status_divergence"
+        ],
+        "sources": {
+          "carrier": {
+            "status": "delivered",
+            "happened": 1799994986,
+            "seq": 2
+          },
+          "crm": {
+            "status": "created",
+            "happened": 1799993511,
+            "seq": 1
+          },
+          "warehouse": {
+            "status": "delivered",
+            "happened": 1799994011,
+            "seq": 1
+          }
+        }
+      },
+      {
+        "shipment": "S000000013",
+        "state": "in_transit",
+        "authority": "carrier",
+        "due": 1799995013,
+        "flags": [
+          "overdue_open"
+        ],
+        "sources": {
+          "carrier": {
+            "status": "in_transit",
+            "happened": 1799994988,
+            "seq": 2
+          },
+          "crm": {
+            "status": "in_transit",
+            "happened": 1799993513,
+            "seq": 1
+          },
+          "warehouse": {
+            "status": "in_transit",
+            "happened": 1799994013,
+            "seq": 1
+          }
+        }
+      },
+      {
+        "shipment": "S000000021",
+        "state": "delivered",
+        "authority": "carrier",
+        "due": 1799995021,
+        "flags": [
+          "late_delivery"
+        ],
+        "sources": {
+          "carrier": {
+            "status": "delivered",
+            "happened": 1799995036,
+            "seq": 2
+          },
+          "crm": {
+            "status": "delivered",
+            "happened": 1799993521,
+            "seq": 1
+          },
+          "warehouse": {
+            "status": "delivered",
+            "happened": 1799994021,
+            "seq": 1
+          }
+        }
+      },
+      {
+        "shipment": "S000000033",
+        "state": "delivered",
+        "authority": "carrier",
+        "due": 1799995033,
+        "flags": [
+          "status_divergence"
+        ],
+        "sources": {
+          "carrier": {
+            "status": "delivered",
+            "happened": 1799995008,
+            "seq": 2
+          },
+          "crm": {
+            "status": "created",
+            "happened": 1799993533,
+            "seq": 1
+          },
+          "warehouse": {
+            "status": "delivered",
+            "happened": 1799994033,
+            "seq": 1
+          }
+        }
+      },
+      {
+        "shipment": "S000000063",
+        "state": "delivered",
+        "authority": "carrier",
+        "due": 1799995063,
+        "flags": [
+          "late_delivery"
+        ],
+        "sources": {
+          "carrier": {
+            "status": "delivered",
+            "happened": 1799995078,
+            "seq": 2
+          },
+          "crm": {
+            "status": "delivered",
+            "happened": 1799993563,
+            "seq": 1
+          },
+          "warehouse": {
+            "status": "delivered",
+            "happened": 1799994063,
+            "seq": 1
+          }
+        }
+      },
+      {
+        "shipment": "S000000085",
+        "state": "delivered",
+        "authority": "carrier",
+        "due": 1799995085,
+        "flags": [
+          "status_divergence",
+          "terminal_conflict"
+        ],
+        "sources": {
+          "carrier": {
+            "status": "delivered",
+            "happened": 1799995060,
+            "seq": 2
+          },
+          "crm": {
+            "status": "cancelled",
+            "happened": 1799993585,
+            "seq": 1
+          },
+          "warehouse": {
+            "status": "delivered",
+            "happened": 1799994085,
+            "seq": 1
+          }
+        }
+      },
+      {
+        "shipment": "S000000104",
+        "state": "in_transit",
+        "authority": "carrier",
+        "due": 1799995104,
+        "flags": [
+          "overdue_open"
+        ],
+        "sources": {
+          "carrier": {
+            "status": "in_transit",
+            "happened": 1799995079,
+            "seq": 2
+          },
+          "crm": {
+            "status": "in_transit",
+            "happened": 1799993604,
+            "seq": 1
+          },
+          "warehouse": {
+            "status": "in_transit",
+            "happened": 1799994104,
+            "seq": 1
+          }
+        }
+      },
+      {
+        "shipment": "S000000110",
+        "state": "delivered",
+        "authority": "carrier",
+        "due": 1799995110,
+        "flags": [
+          "status_divergence"
+        ],
+        "sources": {
+          "carrier": {
+            "status": "delivered",
+            "happened": 1799995085,
+            "seq": 2
+          },
+          "crm": {
+            "status": "created",
+            "happened": 1799993610,
+            "seq": 1
+          },
+          "warehouse": {
+            "status": "delivered",
+            "happened": 1799994110,
+            "seq": 1
+          }
+        }
+      }
+    ]
+  },
+  "audit": [
+    {
+      "shard": 0,
+      "integrity": "ok",
+      "head_mismatches": 0,
+      "orphan_heads": 0
+    },
+    {
+      "shard": 1,
+      "integrity": "ok",
+      "head_mismatches": 0,
+      "orphan_heads": 0
+    },
+    {
+      "shard": 2,
+      "integrity": "ok",
+      "head_mismatches": 0,
+      "orphan_heads": 0
+    },
+    {
+      "shard": 3,
+      "integrity": "ok",
+      "head_mismatches": 0,
+      "orphan_heads": 0
+    },
+    {
+      "shard": 4,
+      "integrity": "ok",
+      "head_mismatches": 0,
+      "orphan_heads": 0
+    },
+    {
+      "shard": 5,
+      "integrity": "ok",
+      "head_mismatches": 0,
+      "orphan_heads": 0
+    },
+    {
+      "shard": 6,
+      "integrity": "ok",
+      "head_mismatches": 0,
+      "orphan_heads": 0
+    },
+    {
+      "shard": 7,
+      "integrity": "ok",
+      "head_mismatches": 0,
+      "orphan_heads": 0
+    }
+  ],
+  "live_files_bytes": 396193805,
+  "seconds": {
+    "initial": 44.499,
+    "replayed": 85.539,
+    "report_and_audit": 11.263,
+    "end_to_end": 141.3
+  }
+}
