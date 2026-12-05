@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DispatchMesh | Операционная панель</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+<main>
+<header><span>DISPATCHMESH / LOCAL EDITION</span><h1>Где застряли отправления?</h1><p>Сверка статусов CRM, склада и перевозчика. Для демо используются синтетические данные.</p></header>
+<div class="status" id="status" aria-live="polite">Загрузка отчёта…</div>
+<div class="cards" id="cards"></div>
+<section><h2>Проверить отправление</h2>
+<form id="lookup"><label for="shipment">ID отправления</label><div><input id="shipment" placeholder="S000000000" maxlength="100" required><button>Найти</button></div></form>
+<div id="detail" aria-live="polite"></div></section>
+<section><h2>Примеры расхождений</h2><p>Нажмите на отправление, чтобы сравнить независимые источники.</p><div id="examples"></div></section>
+</main></html>
