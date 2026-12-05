@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dispatchmesh"
+version = "0.1.0"
+description = "Shipment event reconciliation and SLA monitoring"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+dispatchmesh = "dispatchmesh.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["dispatchmesh*"]
+
+[tool.setuptools.package-data]
+dispatchmesh = ["static/*.html", "static/*.js", "static/*.css"]
